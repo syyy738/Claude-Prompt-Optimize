@@ -1,0 +1,11 @@
+{
+  "_note": "mode: 'auto' 自动读取 Claude Code 配置 | 'custom' 使用下方自定义配置",
+  "mode": "auto",
+  "custom": {
+    "_provider_note": "支持: anthropic | openai | deepseek",
+    "provider": "deepseek",
+    "apiKey": "",
+    "baseURL": "",
+    "model": ""
+  }
+}

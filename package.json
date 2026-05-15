@@ -1,0 +1,9 @@
+{
+  "name": "claude-prompt-optimizer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "cpo": "node scripts/cpo.js"
+  }
+}
